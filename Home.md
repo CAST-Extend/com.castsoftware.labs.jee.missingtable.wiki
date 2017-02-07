@@ -15,6 +15,6 @@ The extension also creates a link to the “Missing” artifact (Use, Call…)
 The extension is based on sqlparse (https://github.com/andialbrecht/sqlparse) and plyj (https://github.com/musiKk/plyj).
 
 Authors:
-Julien Godfroid
-Pierre-Denis Vanduynslager
+Julien Godfroid,
+Pierre-Denis Vanduynslager,
 José Artéro
