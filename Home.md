@@ -10,7 +10,7 @@ How does the extension work?
 If the table / procedure is not part of the database source code of the application being analyzed, then the extension creates a “Missing Table” or a “Missing Procedure” artifacts.
 The missing db objects detected by the extension can for instance be visualized in CAST Enlighten.
 Note that “missing tables” have no columns.
-The extension will also creates a "Use" or "Call" link to this “Missing” artifact.
+The extension will also creates a "Use" or "Call" link to this missing artifact.
 
 The extension is based on sqlparse (https://github.com/andialbrecht/sqlparse) and plyj (https://github.com/musiKk/plyj).
 
