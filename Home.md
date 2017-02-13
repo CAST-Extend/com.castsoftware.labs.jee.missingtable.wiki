@@ -3,18 +3,18 @@ Objective:
 This is very useful for instance in a Function Point measurement context.
 
 When should it be used?
-  > During the initial analysis iteration in order to help detect incomplete database code delivery
-  > Once detected, the reported missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and rerunning the analysis.
+  > During the initial analysis iteration(s) in order to help detect incomplete database code delivery
+  > Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code deliveryand then rerunning the analysis.
 Note that “missing tables” have no columns.
 
 How the extension works:
-The extension tries to detects missing tables & procedures by scanning JPA Annotations and dynamic SQL calls like JDBC prapareStatement or prepareCall... (see list below).
-If the table / procedure is not part of the database source code of the application being analyzed, then the extension creates a “Missing Table” or “Missing Procedure” artifacts.
-The extension also creates a link to the “Missing” artifact (Use, Call…).
+The extension tries to detects missing tables & procedures by scanning JPA Annotations and dynamic SQL calls like JDBC prapareStatement() or prepareCall(): see list below.
+If the table / procedure is not part of the database source code of the application being analyzed, then the extension creates a “Missing Table” or a “Missing Procedure” artifacts.
+The extension will also creates a "Use" or "Call" link to this “Missing” artifact.
 
 The extension is based on sqlparse (https://github.com/andialbrecht/sqlparse) and plyj (https://github.com/musiKk/plyj).
 
-List of java sql method currently parametrized inside the exension and for which the embedded SQL will be scanned (if needed, this list can easily be enriched directly in the extension source code of the extension):
+On top of the JPA Annotations considered by this extension, you will find below the list of java sql method currently parametrized inside the extension and for which the embedded SQL will be parsed and searched for tables/procedures missing in the applicaion. If required, this list can easily be enriched directly inside the extension's source code:
 - java.sql.Statement.executeUpdate()
 - java.sql.Statement.addBatch()
 - java.sql.Statement.execute()
