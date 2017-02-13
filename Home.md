@@ -3,7 +3,7 @@ Objective:
 This is very useful for instance in a Function Point measurement context.
 
 When should it be used?
-  > During the initial analysis iteration(s) in order to help detect incomplete database code delivery. Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code deliveryand then rerunning the analysis.
+  > During the initial analysis iteration(s) in order to help detect incomplete database code delivery. Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
 Note that “missing tables” have no columns.
 
 How the extension works:
