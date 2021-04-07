@@ -145,11 +145,12 @@ On top of the JPA Annotations considered by this extension, you will find below 
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-|useSelectLink  |Java Objects|	UnknownTable|	
-|useInsertLink  |Java Objects|	UnknownTable|	
-|useUpdateLink  |Java Objects|	UnknownTable|	
-|useDeleteLink  |Java Objects|	UnknownTable|	
-|callLink	|Java Objects|	UnknownProcedure|		
+|useSelectLink  |Java Method/Constructor|	UnknownTable|	
+|useInsertLink  |Java Method/Constructor|	UnknownTable|	
+|useUpdateLink  |Java Method/Constructor|	UnknownTable|	
+|useDeleteLink  |Java Method/Constructor|	UnknownTable|	
+|callLink	|Java Method/Constructor|	UnknownProcedure|		
+|callLink	|Java Class with Annotation|	UnknownTable/procedure|		
 
 
 
