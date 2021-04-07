@@ -171,8 +171,7 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-Call procedures not supported.
-
+NA
 <a name="rn"></a>
 # Release Notes
 
