@@ -141,6 +141,7 @@ On top of the JPA Annotations considered by this extension, you will find below 
 |2014000|UnknownTable|Missing Table|
 |2014001|UnknownColumn|Missing Column|
 |2014002|UnknownProcedure|Missing Procedure|
+|2014003|UnknownFunction|Missing Function|
 
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
@@ -151,8 +152,7 @@ On top of the JPA Annotations considered by this extension, you will find below 
 |useDeleteLink  |Java Method/Constructor|	UnknownTable|	
 |callLink	|Java Method/Constructor|	UnknownProcedure|		
 |callLink	|Java Class with Annotation|	UnknownTable/procedure|		
-
-
+|useSelectLink  |Java Class with Annotation|	UnknownFunction|		
 
 
 <a name="graphical"></a>
@@ -182,3 +182,6 @@ NA
 ## Version 1.0.0 Release Notes
 * Updated Inherited categories in the metamodel.
 This extension is set as dependant to another labs extension com.castsoftware.labs.cobol.missingtable.
+
+## Version 1.0.1 Release Notes
+* Added support to calls to SQL functions.
