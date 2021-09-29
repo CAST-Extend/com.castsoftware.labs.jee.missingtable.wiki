@@ -230,4 +230,4 @@ This extension is set as dependant to another labs extension com.castsoftware.la
 * Added support to calls to SQL functions.
 
 ## Version 1.0.2 Release Notes
-* Added support to additional frameworks. A report is generated and visible in CMS/CONSOLE.
+* Support to additional frameworks. A report is generated and visible in CMS/CONSOLE.
