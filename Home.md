@@ -134,6 +134,49 @@ On top of the JPA Annotations considered by this extension, you will find below 
 - java.sql.Connection.prepareStatement()
 - java.sql.Connection.prepareStatement()
 - java.sql.Connection.prepareStatement()
+- java.beans.Expression.execute()
+- java.beans.Statement.execute()
+- java.sql.CallableStatement.execute(java.lang.String)
+- java.sql.CallableStatement.execute(java.lang.String,int)
+- java.sql.CallableStatement.execute(java.lang.String,int[])
+- java.sql.CallableStatement.execute(java.lang.String,java.lang.String[])
+- java.sql.CallableStatement.executeBatch()
+- java.sql.CallableStatement.executeLargeBatch()
+- java.sql.CallableStatement.executeLargeUpdate()
+- java.sql.CallableStatement.executeLargeUpdate(java.lang.String)
+- java.sql.CallableStatement.executeLargeUpdate(java.lang.String,int)
+- java.sql.CallableStatement.executeLargeUpdate(java.lang.String,int[])
+- java.sql.CallableStatement.executeLargeUpdate(java.lang.String,java.lang.String[])
+- java.sql.CallableStatement.executeQuery(java.lang.String)
+- java.sql.CallableStatement.executeUpdate(java.lang.String)
+- java.sql.CallableStatement.executeUpdate(java.lang.String,int)
+- java.sql.CallableStatement.executeUpdate(java.lang.String,int[])
+- java.sql.CallableStatement.executeUpdate(java.lang.String,java.lang.String[])
+- java.sql.PreparedStatement.execute(java.lang.String)
+- java.sql.PreparedStatement.execute(java.lang.String,int)
+- java.sql.PreparedStatement.execute(java.lang.String,int[])
+- java.sql.PreparedStatement.execute(java.lang.String,java.lang.String[])
+- java.sql.PreparedStatement.executeBatch()
+- java.sql.PreparedStatement.executeLargeBatch()
+- java.sql.PreparedStatement.executeLargeUpdate()
+- java.sql.PreparedStatement.executeLargeUpdate(java.lang.String)
+- java.sql.PreparedStatement.executeLargeUpdate(java.lang.String,int)
+- java.sql.PreparedStatement.executeLargeUpdate(java.lang.String,int[])
+- java.sql.PreparedStatement.executeLargeUpdate(java.lang.String,java.lang.String[])
+- java.sql.PreparedStatement.executeQuery(java.lang.String)
+- java.sql.PreparedStatement.executeUpdate(java.lang.String)
+- java.sql.PreparedStatement.executeUpdate(java.lang.String,int)
+- java.sql.PreparedStatement.executeUpdate(java.lang.String,int[])
+- java.sql.PreparedStatement.executeUpdate(java.lang.String,java.lang.String[])
+- java.sql.Statement.execute(java.lang.String,java.lang.String[])
+- java.sql.Statement.executeBatch()
+- java.sql.Statement.executeLargeBatch()
+- java.sql.Statement.executeLargeUpdate(java.lang.String)
+- java.sql.Statement.executeLargeUpdate(java.lang.String,int)
+- java.sql.Statement.executeLargeUpdate(java.lang.String,int[])
+- java.sql.Statement.executeLargeUpdate(java.lang.String,java.lang.String[])
+- java.sql.Statement.executeUpdate(java.lang.String,java.lang.String[])
+
 
 ## List of custom objects
 | ID          | Custom object type    | 
@@ -185,3 +228,6 @@ This extension is set as dependant to another labs extension com.castsoftware.la
 
 ## Version 1.0.1 Release Notes
 * Added support to calls to SQL functions.
+
+## Version 1.0.2 Release Notes
+* Added support to additional frameworks. A report is generated and visible in CMS/CONSOLE.
