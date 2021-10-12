@@ -501,3 +501,6 @@ This extension is set as dependant to another labs extension com.castsoftware.la
 
 ## Version 1.0.3 Release Notes
 * Support to additional frameworks
+
+## Version 1.0.4 Release Notes
+* saving sql query to cobol object as property.
